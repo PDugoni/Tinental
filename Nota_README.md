@@ -1,3 +1,9 @@
+Main_Corretto --> Contiene lo sviluppo della consegna nella forma di Jupyter Notebook
+
+OLD_Main --> Contiene una prima soluzione con un errore non visto nei dati.
+
+
+
 **Problemi per un impianto vero:**
 
 - Modello puramente deterministico. Il modello assume i valori di Prelievo previsto come dati certi quando realisticamente possono essere soggetti a fluttuazioni di cui il modello
